@@ -1,6 +1,6 @@
 context:
   name: bumps
-  version: "1.0.5"
+  version: "1.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 9a97ca9f31bc4d5dfae2413b56659ad91cdcd3fea664e98cbdcccf107103aa3a
+  sha256: f592d20acf3416d53de8388483dc7afa7d053caeb33b3a14aeaa5abac9e42c42
 
 build:
   number: 0
